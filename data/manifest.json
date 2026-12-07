@@ -1,22 +1,21 @@
 {
   "schemaVersion": "2.1",
-  "generatedAt": "2026-12-06T14:09:25.841Z",
+  "generatedAt": "2026-12-07T16:38:00.139Z",
   "status": "degraded",
-  "articleCount": 6,
-  "publishedToday": 0,
+  "articleCount": 14,
+  "publishedToday": 3,
   "feedsAttempted": 5,
-  "feedsSucceeded": 1,
+  "feedsSucceeded": 2,
   "feedsFailed": [
     "Mining.com",
     "SteelOrbis",
-    "Supply Chain Dive",
     "Reuters Business"
   ],
   "feedHealth": [
     {
       "name": "worldsteel",
       "status": "live",
-      "lastSuccess": "2026-12-06T14:09:09.477Z",
+      "lastSuccess": "2026-12-07T16:37:58.601Z",
       "reason": null,
       "itemsKept": 6
     },
@@ -36,10 +35,10 @@
     },
     {
       "name": "Supply Chain Dive",
-      "status": "failed",
-      "lastSuccess": "2026-12-05T13:58:49.885Z",
-      "reason": "Timeout (15s)",
-      "itemsKept": 0
+      "status": "live",
+      "lastSuccess": "2026-12-07T16:37:58.601Z",
+      "reason": null,
+      "itemsKept": 8
     },
     {
       "name": "Reuters Business",
@@ -50,12 +49,16 @@
     }
   ],
   "sourceDistribution": {
-    "worldsteel": 6
+    "worldsteel": 6,
+    "Supply Chain Dive": 8
   },
   "oldestArticle": "2026-11-18T12:20:48.000Z",
-  "newestArticle": "2026-12-03T07:53:48.000Z",
+  "newestArticle": "2026-12-07T14:57:00.000Z",
   "rejected": {
-    "total": 0,
-    "byReason": {}
+    "total": 2,
+    "byReason": {
+      "below-amns-floor": 1,
+      "no-procurement-signal": 1
+    }
   }
 }
