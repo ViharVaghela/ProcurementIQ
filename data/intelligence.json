@@ -1,7 +1,34 @@
 {
   "schemaVersion": "2.1",
-  "__lastGoodGeneratedAt": "2026-12-13T19:42:05.694Z",
+  "__lastGoodGeneratedAt": "2026-12-14T21:56:49.692Z",
   "articles": [
+    {
+      "headline": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+      "summary": "Could your RFID data be doing more? One pilot&#39;s results say yes.",
+      "url": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
+      "source": "Supply Chain Dive",
+      "sourceConf": 85,
+      "feedTier": 2,
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "ingestedAt": "2026-12-14T21:56:49.370Z",
+      "id": "a_21a9233c6ed4",
+      "steelStream": false,
+      "tags": [
+        "Iron Ore"
+      ],
+      "category": "Risk Intelligence",
+      "urgency": "ACTION",
+      "costImpact": 1,
+      "supplyRisk": 4,
+      "urgencyScore": 3,
+      "strategic": 1,
+      "riskScore": 4,
+      "oppScore": 1,
+      "amnsScore": 55,
+      "amnsBand": "Low",
+      "breaking": true,
+      "trending": false
+    },
     {
       "headline": "Blog: Reflections on International Process Safety Day 2026",
       "summary": "The steel industry reflects on progress and reinforces its commitment to safety and health using proactive approaches. Read more. The post Blog: Reflections on International Process Safety Day 2026 appeared first on worldsteel.org .",
@@ -10,7 +37,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-02T04:59:56.000Z",
-      "ingestedAt": "2026-12-13T19:42:04.661Z",
+      "ingestedAt": "2026-12-14T21:56:49.054Z",
       "id": "a_5dde0abc418d",
       "steelStream": true,
       "tags": [
@@ -38,7 +65,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-24T09:02:29.000Z",
-      "ingestedAt": "2026-12-13T19:42:04.661Z",
+      "ingestedAt": "2026-12-14T21:56:49.054Z",
       "id": "a_1c599f36ffeb",
       "steelStream": true,
       "tags": [
@@ -66,7 +93,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-03T07:53:48.000Z",
-      "ingestedAt": "2026-12-13T19:42:04.660Z",
+      "ingestedAt": "2026-12-14T21:56:49.053Z",
       "id": "a_61e31756f73c",
       "steelStream": true,
       "tags": [
@@ -93,7 +120,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-25T07:14:18.000Z",
-      "ingestedAt": "2026-12-13T19:42:04.661Z",
+      "ingestedAt": "2026-12-14T21:56:49.054Z",
       "id": "a_33db51ec0f3a",
       "steelStream": true,
       "tags": [
@@ -120,7 +147,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-18T12:36:26.000Z",
-      "ingestedAt": "2026-12-13T19:42:04.662Z",
+      "ingestedAt": "2026-12-14T21:56:49.054Z",
       "id": "a_7ad0e5d768de",
       "steelStream": true,
       "tags": [
@@ -147,7 +174,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-18T12:20:48.000Z",
-      "ingestedAt": "2026-12-13T19:42:04.662Z",
+      "ingestedAt": "2026-12-14T21:56:49.055Z",
       "id": "a_b9dc1e2474eb",
       "steelStream": true,
       "tags": [
@@ -174,7 +201,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-18T11:42:33.000Z",
-      "ingestedAt": "2026-12-13T19:42:04.656Z",
+      "ingestedAt": "2026-12-14T21:56:49.051Z",
       "id": "a_40b301298894",
       "steelStream": true,
       "tags": [
@@ -195,35 +222,6 @@
       "trending": false
     },
     {
-      "headline": "Victoria’s Secret freight costs rise as some logistics go in-house",
-      "summary": "The retailer was forced to handle freight for stores after the end of a service agreement, compounding other logistics hurdles.",
-      "url": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
-      "source": "Supply Chain Dive",
-      "sourceConf": 85,
-      "feedTier": 2,
-      "publishedAt": "2026-12-10T12:16:00.000Z",
-      "ingestedAt": "2026-12-13T19:42:05.175Z",
-      "id": "a_797f9cd9c867",
-      "steelStream": false,
-      "tags": [
-        "Iron Ore",
-        "Freight",
-        "Logistics"
-      ],
-      "category": "Risk Intelligence",
-      "urgency": "INFO",
-      "costImpact": 2,
-      "supplyRisk": 1,
-      "urgencyScore": 2,
-      "strategic": 1,
-      "riskScore": 1,
-      "oppScore": 1,
-      "amnsScore": 65,
-      "amnsBand": "Medium",
-      "breaking": false,
-      "trending": false
-    },
-    {
       "headline": "How non-food CPGs are reworking supply chains to absorb rising costs",
       "summary": "Companies such as Procter &amp; Gamble and Est&eacute;e Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
       "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
@@ -231,7 +229,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-10T18:58:00.000Z",
-      "ingestedAt": "2026-12-13T19:42:05.175Z",
+      "ingestedAt": "2026-12-14T21:56:49.371Z",
       "id": "a_ce04e5e141b7",
       "steelStream": false,
       "tags": [
@@ -258,7 +256,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-11T17:30:00.000Z",
-      "ingestedAt": "2026-12-13T19:42:05.174Z",
+      "ingestedAt": "2026-12-14T21:56:49.371Z",
       "id": "a_d94be20df206",
       "steelStream": false,
       "tags": [
