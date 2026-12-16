@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.1",
-  "generatedAt": "2026-12-16T00:54:13.121Z",
+  "generatedAt": "2026-12-16T15:46:37.150Z",
   "status": "degraded",
   "articleCount": 10,
-  "publishedToday": 0,
+  "publishedToday": 2,
   "feedsAttempted": 5,
   "feedsSucceeded": 2,
   "feedsFailed": [
@@ -15,7 +15,7 @@
     {
       "name": "worldsteel",
       "status": "live",
-      "lastSuccess": "2026-12-16T00:54:11.171Z",
+      "lastSuccess": "2026-12-16T15:46:35.149Z",
       "reason": null,
       "itemsKept": 8
     },
@@ -36,7 +36,7 @@
     {
       "name": "Supply Chain Dive",
       "status": "live",
-      "lastSuccess": "2026-12-16T00:54:11.171Z",
+      "lastSuccess": "2026-12-16T15:46:35.149Z",
       "reason": null,
       "itemsKept": 3
     },
@@ -53,12 +53,12 @@
     "Supply Chain Dive": 3
   },
   "oldestArticle": "2026-11-18T11:42:33.000Z",
-  "newestArticle": "2026-12-15T15:13:00.000Z",
+  "newestArticle": "2026-12-16T15:27:00.000Z",
   "rejected": {
     "total": 7,
     "byReason": {
-      "below-amns-floor": 3,
-      "no-procurement-signal": 4
+      "no-procurement-signal": 4,
+      "below-amns-floor": 3
     }
   }
 }
