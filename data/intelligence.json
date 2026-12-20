@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "__lastGoodGeneratedAt": "2026-12-19T10:27:05.030Z",
+  "__lastGoodGeneratedAt": "2026-12-20T10:33:59.513Z",
   "articles": [
     {
       "headline": "Blog: Reflections on International Process Safety Day 2026",
@@ -10,7 +10,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-02T04:59:56.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.376Z",
+      "ingestedAt": "2026-12-20T10:33:58.968Z",
       "id": "a_5dde0abc418d",
       "steelStream": true,
       "tags": [
@@ -38,7 +38,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-24T09:02:29.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.376Z",
+      "ingestedAt": "2026-12-20T10:33:58.968Z",
       "id": "a_1c599f36ffeb",
       "steelStream": true,
       "tags": [
@@ -66,7 +66,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-09T08:53:26.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.373Z",
+      "ingestedAt": "2026-12-20T10:33:58.966Z",
       "id": "a_40b301298894",
       "steelStream": true,
       "tags": [
@@ -94,7 +94,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-03T07:53:48.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.375Z",
+      "ingestedAt": "2026-12-20T10:33:58.968Z",
       "id": "a_61e31756f73c",
       "steelStream": true,
       "tags": [
@@ -121,7 +121,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-25T07:14:18.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.376Z",
+      "ingestedAt": "2026-12-20T10:33:58.968Z",
       "id": "a_33db51ec0f3a",
       "steelStream": true,
       "tags": [
@@ -148,7 +148,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-18T16:35:25.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.730Z",
+      "ingestedAt": "2026-12-20T10:33:59.276Z",
       "id": "a_6cb20ca2b821",
       "steelStream": false,
       "tags": [
@@ -158,7 +158,7 @@
       "urgency": "MONITOR",
       "costImpact": 1,
       "supplyRisk": 1,
-      "urgencyScore": 5,
+      "urgencyScore": 4,
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 1,
@@ -175,7 +175,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-18T15:41:33.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.731Z",
+      "ingestedAt": "2026-12-20T10:33:59.277Z",
       "id": "a_6d836147837c",
       "steelStream": false,
       "tags": [
@@ -186,7 +186,7 @@
       "urgency": "INFO",
       "costImpact": 4,
       "supplyRisk": 1,
-      "urgencyScore": 3,
+      "urgencyScore": 2,
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 1,
@@ -203,7 +203,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-18T12:35:00.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.731Z",
+      "ingestedAt": "2026-12-20T10:33:59.277Z",
       "id": "a_ad1d00449456",
       "steelStream": false,
       "tags": [
@@ -213,7 +213,7 @@
       "urgency": "ACTION",
       "costImpact": 1,
       "supplyRisk": 4,
-      "urgencyScore": 3,
+      "urgencyScore": 2,
       "strategic": 1,
       "riskScore": 4,
       "oppScore": 2,
@@ -230,7 +230,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-17T14:41:41.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.732Z",
+      "ingestedAt": "2026-12-20T10:33:59.277Z",
       "id": "a_67c48eedd3ad",
       "steelStream": false,
       "tags": [
@@ -257,7 +257,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-17T12:48:00.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.732Z",
+      "ingestedAt": "2026-12-20T10:33:59.277Z",
       "id": "a_2fa1de767cad",
       "steelStream": false,
       "tags": [
@@ -284,7 +284,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-16T15:27:00.000Z",
-      "ingestedAt": "2026-12-19T10:27:04.733Z",
+      "ingestedAt": "2026-12-20T10:33:59.278Z",
       "id": "a_e73b9b8ed015",
       "steelStream": false,
       "tags": [
