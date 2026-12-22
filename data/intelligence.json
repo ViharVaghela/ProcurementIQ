@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "__lastGoodGeneratedAt": "2026-12-21T12:33:42.428Z",
+  "__lastGoodGeneratedAt": "2026-12-22T12:23:07.981Z",
   "articles": [
     {
       "headline": "Blog: Reflections on International Process Safety Day 2026",
@@ -10,7 +10,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-02T04:59:56.000Z",
-      "ingestedAt": "2026-12-21T12:33:41.822Z",
+      "ingestedAt": "2026-12-22T12:23:06.973Z",
       "id": "a_5dde0abc418d",
       "steelStream": true,
       "tags": [
@@ -31,6 +31,34 @@
       "trending": false
     },
     {
+      "headline": "November 2026 crude steel production",
+      "summary": "World crude steel production for the 70 countries reporting to worldsteel was 137.6 million tonnes (Mt) in November 2026, a 2.4% decrease compared to November 2025. The post November 2026 crude steel production appeared first on worldsteel.org .",
+      "url": "https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/",
+      "source": "worldsteel",
+      "sourceConf": 91,
+      "feedTier": 1,
+      "publishedAt": "2026-12-22T08:27:35.000Z",
+      "ingestedAt": "2026-12-22T12:23:06.970Z",
+      "id": "a_8ca40ee9ebc4",
+      "steelStream": true,
+      "tags": [
+        "Steel",
+        "Energy"
+      ],
+      "category": "Commodity Intelligence",
+      "urgency": "INFO",
+      "costImpact": 3,
+      "supplyRisk": 1,
+      "urgencyScore": 3,
+      "strategic": 1,
+      "riskScore": 1,
+      "oppScore": 2,
+      "amnsScore": 72,
+      "amnsBand": "Medium",
+      "breaking": false,
+      "trending": false
+    },
+    {
       "headline": "October 2026 crude steel production",
       "summary": "World crude steel production for the 70 countries reporting to worldsteel was 142.4 million tonnes (Mt) in October 2026, a 1.1% decrease compared to October 2025. The post October 2026 crude steel production appeared first on worldsteel.org .",
       "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
@@ -38,7 +66,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-24T09:02:29.000Z",
-      "ingestedAt": "2026-12-21T12:33:41.823Z",
+      "ingestedAt": "2026-12-22T12:23:06.973Z",
       "id": "a_1c599f36ffeb",
       "steelStream": true,
       "tags": [
@@ -66,7 +94,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-21T07:53:20.000Z",
-      "ingestedAt": "2026-12-21T12:33:41.819Z",
+      "ingestedAt": "2026-12-22T12:23:06.972Z",
       "id": "a_5528f83b4912",
       "steelStream": true,
       "tags": [
@@ -76,7 +104,7 @@
       "urgency": "INFO",
       "costImpact": 3,
       "supplyRisk": 1,
-      "urgencyScore": 3,
+      "urgencyScore": 2,
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 2,
@@ -93,7 +121,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-09T08:53:26.000Z",
-      "ingestedAt": "2026-12-21T12:33:41.821Z",
+      "ingestedAt": "2026-12-22T12:23:06.972Z",
       "id": "a_40b301298894",
       "steelStream": true,
       "tags": [
@@ -121,7 +149,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-03T07:53:48.000Z",
-      "ingestedAt": "2026-12-21T12:33:41.822Z",
+      "ingestedAt": "2026-12-22T12:23:06.972Z",
       "id": "a_61e31756f73c",
       "steelStream": true,
       "tags": [
@@ -148,7 +176,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-25T07:14:18.000Z",
-      "ingestedAt": "2026-12-21T12:33:41.822Z",
+      "ingestedAt": "2026-12-22T12:23:06.973Z",
       "id": "a_33db51ec0f3a",
       "steelStream": true,
       "tags": [
@@ -175,7 +203,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-18T16:35:25.000Z",
-      "ingestedAt": "2026-12-21T12:33:42.158Z",
+      "ingestedAt": "2026-12-22T12:23:07.378Z",
       "id": "a_6cb20ca2b821",
       "steelStream": false,
       "tags": [
@@ -202,7 +230,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-18T15:41:33.000Z",
-      "ingestedAt": "2026-12-21T12:33:42.158Z",
+      "ingestedAt": "2026-12-22T12:23:07.379Z",
       "id": "a_6d836147837c",
       "steelStream": false,
       "tags": [
@@ -230,7 +258,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-18T12:35:00.000Z",
-      "ingestedAt": "2026-12-21T12:33:42.159Z",
+      "ingestedAt": "2026-12-22T12:23:07.379Z",
       "id": "a_ad1d00449456",
       "steelStream": false,
       "tags": [
@@ -257,7 +285,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-17T14:41:41.000Z",
-      "ingestedAt": "2026-12-21T12:33:42.159Z",
+      "ingestedAt": "2026-12-22T12:23:07.379Z",
       "id": "a_67c48eedd3ad",
       "steelStream": false,
       "tags": [
@@ -284,38 +312,11 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-17T12:48:00.000Z",
-      "ingestedAt": "2026-12-21T12:33:42.160Z",
+      "ingestedAt": "2026-12-22T12:23:07.379Z",
       "id": "a_2fa1de767cad",
       "steelStream": false,
       "tags": [
         "Logistics"
-      ],
-      "category": "Risk Intelligence",
-      "urgency": "INFO",
-      "costImpact": 1,
-      "supplyRisk": 1,
-      "urgencyScore": 2,
-      "strategic": 1,
-      "riskScore": 1,
-      "oppScore": 1,
-      "amnsScore": 50,
-      "amnsBand": "Low",
-      "breaking": false,
-      "trending": false
-    },
-    {
-      "headline": "FedEx’s peak season operations receive a helping hand from robots",
-      "summary": "The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.",
-      "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
-      "source": "Supply Chain Dive",
-      "sourceConf": 85,
-      "feedTier": 2,
-      "publishedAt": "2026-12-16T15:27:00.000Z",
-      "ingestedAt": "2026-12-21T12:33:42.160Z",
-      "id": "a_e73b9b8ed015",
-      "steelStream": false,
-      "tags": [
-        "Freight"
       ],
       "category": "Risk Intelligence",
       "urgency": "INFO",
