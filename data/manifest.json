@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.1",
-  "generatedAt": "2026-12-22T12:23:07.981Z",
+  "generatedAt": "2026-12-23T11:58:21.020Z",
   "status": "degraded",
-  "articleCount": 12,
-  "publishedToday": 1,
+  "articleCount": 10,
+  "publishedToday": 0,
   "feedsAttempted": 5,
   "feedsSucceeded": 2,
   "feedsFailed": [
@@ -15,7 +15,7 @@
     {
       "name": "worldsteel",
       "status": "live",
-      "lastSuccess": "2026-12-22T12:23:06.118Z",
+      "lastSuccess": "2026-12-23T11:58:19.309Z",
       "reason": null,
       "itemsKept": 7
     },
@@ -36,9 +36,9 @@
     {
       "name": "Supply Chain Dive",
       "status": "live",
-      "lastSuccess": "2026-12-22T12:23:06.118Z",
+      "lastSuccess": "2026-12-23T11:58:19.309Z",
       "reason": null,
-      "itemsKept": 5
+      "itemsKept": 3
     },
     {
       "name": "Reuters Business",
@@ -50,15 +50,15 @@
   ],
   "sourceDistribution": {
     "worldsteel": 7,
-    "Supply Chain Dive": 5
+    "Supply Chain Dive": 3
   },
   "oldestArticle": "2026-11-24T09:02:29.000Z",
-  "newestArticle": "2026-12-22T08:27:35.000Z",
+  "newestArticle": "2026-12-22T15:49:37.000Z",
   "rejected": {
-    "total": 5,
+    "total": 7,
     "byReason": {
-      "no-procurement-signal": 3,
-      "below-amns-floor": 2
+      "below-amns-floor": 4,
+      "no-procurement-signal": 3
     }
   }
 }
