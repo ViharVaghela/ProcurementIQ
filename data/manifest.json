@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "generatedAt": "2026-12-23T11:58:21.020Z",
+  "generatedAt": "2026-12-24T12:06:02.014Z",
   "status": "degraded",
   "articleCount": 10,
   "publishedToday": 0,
@@ -15,9 +15,9 @@
     {
       "name": "worldsteel",
       "status": "live",
-      "lastSuccess": "2026-12-23T11:58:19.309Z",
+      "lastSuccess": "2026-12-24T12:06:00.284Z",
       "reason": null,
-      "itemsKept": 7
+      "itemsKept": 6
     },
     {
       "name": "Mining.com",
@@ -36,9 +36,9 @@
     {
       "name": "Supply Chain Dive",
       "status": "live",
-      "lastSuccess": "2026-12-23T11:58:19.309Z",
+      "lastSuccess": "2026-12-24T12:06:00.284Z",
       "reason": null,
-      "itemsKept": 3
+      "itemsKept": 4
     },
     {
       "name": "Reuters Business",
@@ -49,16 +49,16 @@
     }
   ],
   "sourceDistribution": {
-    "worldsteel": 7,
-    "Supply Chain Dive": 3
+    "worldsteel": 6,
+    "Supply Chain Dive": 4
   },
-  "oldestArticle": "2026-11-24T09:02:29.000Z",
-  "newestArticle": "2026-12-22T15:49:37.000Z",
+  "oldestArticle": "2026-11-25T07:14:18.000Z",
+  "newestArticle": "2026-12-23T18:56:00.000Z",
   "rejected": {
-    "total": 7,
+    "total": 6,
     "byReason": {
       "below-amns-floor": 4,
-      "no-procurement-signal": 3
+      "no-procurement-signal": 2
     }
   }
 }

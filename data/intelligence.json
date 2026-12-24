@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "__lastGoodGeneratedAt": "2026-12-23T11:58:21.020Z",
+  "__lastGoodGeneratedAt": "2026-12-24T12:06:02.014Z",
   "articles": [
     {
       "headline": "Blog: Reflections on International Process Safety Day 2026",
@@ -10,7 +10,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-02T04:59:56.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.240Z",
+      "ingestedAt": "2026-12-24T12:06:01.130Z",
       "id": "a_5dde0abc418d",
       "steelStream": true,
       "tags": [
@@ -38,36 +38,8 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-22T08:27:35.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.238Z",
+      "ingestedAt": "2026-12-24T12:06:01.127Z",
       "id": "a_8ca40ee9ebc4",
-      "steelStream": true,
-      "tags": [
-        "Steel",
-        "Energy"
-      ],
-      "category": "Commodity Intelligence",
-      "urgency": "INFO",
-      "costImpact": 3,
-      "supplyRisk": 1,
-      "urgencyScore": 2,
-      "strategic": 1,
-      "riskScore": 1,
-      "oppScore": 2,
-      "amnsScore": 72,
-      "amnsBand": "Medium",
-      "breaking": false,
-      "trending": false
-    },
-    {
-      "headline": "October 2026 crude steel production",
-      "summary": "World crude steel production for the 70 countries reporting to worldsteel was 142.4 million tonnes (Mt) in October 2026, a 1.1% decrease compared to October 2025. The post October 2026 crude steel production appeared first on worldsteel.org .",
-      "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
-      "source": "worldsteel",
-      "sourceConf": 91,
-      "feedTier": 1,
-      "publishedAt": "2026-11-24T09:02:29.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.240Z",
-      "id": "a_1c599f36ffeb",
       "steelStream": true,
       "tags": [
         "Steel",
@@ -94,7 +66,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-21T07:53:20.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.239Z",
+      "ingestedAt": "2026-12-24T12:06:01.129Z",
       "id": "a_5528f83b4912",
       "steelStream": true,
       "tags": [
@@ -121,7 +93,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-09T08:53:26.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.239Z",
+      "ingestedAt": "2026-12-24T12:06:01.130Z",
       "id": "a_40b301298894",
       "steelStream": true,
       "tags": [
@@ -149,7 +121,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-03T07:53:48.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.240Z",
+      "ingestedAt": "2026-12-24T12:06:01.130Z",
       "id": "a_61e31756f73c",
       "steelStream": true,
       "tags": [
@@ -176,7 +148,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-11-25T07:14:18.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.240Z",
+      "ingestedAt": "2026-12-24T12:06:01.131Z",
       "id": "a_33db51ec0f3a",
       "steelStream": true,
       "tags": [
@@ -196,19 +168,46 @@
       "trending": false
     },
     {
-      "headline": "DHL Supply Chain ramps up robot use during peak season",
-      "summary": "The contract logistics provider has kept holiday hiring consistent the past few years by having robots shoulder more of the workload.",
-      "url": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
+      "headline": "Tariffs, war and automation: A visual look at 2026 supply chains",
+      "summary": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.",
+      "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
       "source": "Supply Chain Dive",
       "sourceConf": 85,
       "feedTier": 2,
-      "publishedAt": "2026-12-22T14:00:00.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.666Z",
-      "id": "a_d9351e49661b",
+      "publishedAt": "2026-12-23T18:56:00.000Z",
+      "ingestedAt": "2026-12-24T12:06:01.524Z",
+      "id": "a_bd84212e532e",
       "steelStream": false,
       "tags": [
-        "Iron Ore",
-        "Logistics"
+        "Trade Tariffs",
+        "Digital Procurement"
+      ],
+      "category": "Technology Intelligence",
+      "urgency": "INFO",
+      "costImpact": 1,
+      "supplyRisk": 1,
+      "urgencyScore": 3,
+      "strategic": 4,
+      "riskScore": 1,
+      "oppScore": 1,
+      "amnsScore": 50,
+      "amnsBand": "Low",
+      "breaking": false,
+      "trending": false
+    },
+    {
+      "headline": "Court paves path for $30B of additional tariff refunds",
+      "summary": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
+      "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+      "source": "Supply Chain Dive",
+      "sourceConf": 85,
+      "feedTier": 2,
+      "publishedAt": "2026-12-23T15:29:00.000Z",
+      "ingestedAt": "2026-12-24T12:06:01.525Z",
+      "id": "a_6f6650182c11",
+      "steelStream": false,
+      "tags": [
+        "Trade Tariffs"
       ],
       "category": "Risk Intelligence",
       "urgency": "INFO",
@@ -218,7 +217,7 @@
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 1,
-      "amnsScore": 55,
+      "amnsScore": 50,
       "amnsBand": "Low",
       "breaking": false,
       "trending": false
@@ -231,7 +230,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-22T15:49:37.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.665Z",
+      "ingestedAt": "2026-12-24T12:06:01.526Z",
       "id": "a_57e5747acc38",
       "steelStream": false,
       "tags": [
@@ -241,7 +240,7 @@
       "urgency": "INFO",
       "costImpact": 2,
       "supplyRisk": 1,
-      "urgencyScore": 3,
+      "urgencyScore": 2,
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 2,
@@ -258,7 +257,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-22T15:12:00.000Z",
-      "ingestedAt": "2026-12-23T11:58:20.665Z",
+      "ingestedAt": "2026-12-24T12:06:01.526Z",
       "id": "a_3ff3e90dd727",
       "steelStream": false,
       "tags": [
@@ -268,7 +267,7 @@
       "urgency": "INFO",
       "costImpact": 1,
       "supplyRisk": 1,
-      "urgencyScore": 3,
+      "urgencyScore": 2,
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 1,
