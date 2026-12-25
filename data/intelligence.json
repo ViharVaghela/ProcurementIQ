@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "__lastGoodGeneratedAt": "2026-12-24T12:06:02.014Z",
+  "__lastGoodGeneratedAt": "2026-12-25T11:55:13.163Z",
   "articles": [
     {
       "headline": "Blog: Reflections on International Process Safety Day 2026",
@@ -10,7 +10,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-02T04:59:56.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.130Z",
+      "ingestedAt": "2026-12-25T11:55:12.612Z",
       "id": "a_5dde0abc418d",
       "steelStream": true,
       "tags": [
@@ -38,7 +38,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-22T08:27:35.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.127Z",
+      "ingestedAt": "2026-12-25T11:55:12.609Z",
       "id": "a_8ca40ee9ebc4",
       "steelStream": true,
       "tags": [
@@ -66,7 +66,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-21T07:53:20.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.129Z",
+      "ingestedAt": "2026-12-25T11:55:12.611Z",
       "id": "a_5528f83b4912",
       "steelStream": true,
       "tags": [
@@ -93,7 +93,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-09T08:53:26.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.130Z",
+      "ingestedAt": "2026-12-25T11:55:12.612Z",
       "id": "a_40b301298894",
       "steelStream": true,
       "tags": [
@@ -121,35 +121,8 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-03T07:53:48.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.130Z",
+      "ingestedAt": "2026-12-25T11:55:12.612Z",
       "id": "a_61e31756f73c",
-      "steelStream": true,
-      "tags": [
-        "Steel"
-      ],
-      "category": "Commodity Intelligence",
-      "urgency": "INFO",
-      "costImpact": 2,
-      "supplyRisk": 1,
-      "urgencyScore": 2,
-      "strategic": 1,
-      "riskScore": 1,
-      "oppScore": 1,
-      "amnsScore": 70,
-      "amnsBand": "Medium",
-      "breaking": false,
-      "trending": false
-    },
-    {
-      "headline": "worldsteel announces steelChallenge-21 World Championship Finalists",
-      "summary": "The Regional Championship of steelChallenge-21 took place online for 24 hours on 17 November 2026, with 1,698 registered participants worldwide — 620 university students, 748 industry professionals, and 330 high school students. Find out who the finalists are via this link.",
-      "url": "https://worldsteel.org/media/press-releases/2026/worldsteel-announces-steelchallenge-21-world-championship-finaliststs/",
-      "source": "worldsteel",
-      "sourceConf": 91,
-      "feedTier": 1,
-      "publishedAt": "2026-11-25T07:14:18.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.131Z",
-      "id": "a_33db51ec0f3a",
       "steelStream": true,
       "tags": [
         "Steel"
@@ -175,7 +148,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-23T18:56:00.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.524Z",
+      "ingestedAt": "2026-12-25T11:55:12.853Z",
       "id": "a_bd84212e532e",
       "steelStream": false,
       "tags": [
@@ -186,7 +159,7 @@
       "urgency": "INFO",
       "costImpact": 1,
       "supplyRisk": 1,
-      "urgencyScore": 3,
+      "urgencyScore": 2,
       "strategic": 4,
       "riskScore": 1,
       "oppScore": 1,
@@ -203,7 +176,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-23T15:29:00.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.525Z",
+      "ingestedAt": "2026-12-25T11:55:12.853Z",
       "id": "a_6f6650182c11",
       "steelStream": false,
       "tags": [
@@ -213,7 +186,7 @@
       "urgency": "INFO",
       "costImpact": 1,
       "supplyRisk": 1,
-      "urgencyScore": 3,
+      "urgencyScore": 2,
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 1,
@@ -230,7 +203,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-22T15:49:37.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.526Z",
+      "ingestedAt": "2026-12-25T11:55:12.854Z",
       "id": "a_57e5747acc38",
       "steelStream": false,
       "tags": [
@@ -257,7 +230,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-22T15:12:00.000Z",
-      "ingestedAt": "2026-12-24T12:06:01.526Z",
+      "ingestedAt": "2026-12-25T11:55:12.855Z",
       "id": "a_3ff3e90dd727",
       "steelStream": false,
       "tags": [
