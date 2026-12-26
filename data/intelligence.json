@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "__lastGoodGeneratedAt": "2026-12-25T11:55:13.163Z",
+  "__lastGoodGeneratedAt": "2026-12-26T11:25:23.759Z",
   "articles": [
     {
       "headline": "Blog: Reflections on International Process Safety Day 2026",
@@ -10,7 +10,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-02T04:59:56.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.612Z",
+      "ingestedAt": "2026-12-26T11:25:22.839Z",
       "id": "a_5dde0abc418d",
       "steelStream": true,
       "tags": [
@@ -38,7 +38,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-22T08:27:35.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.609Z",
+      "ingestedAt": "2026-12-26T11:25:22.837Z",
       "id": "a_8ca40ee9ebc4",
       "steelStream": true,
       "tags": [
@@ -66,7 +66,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-21T07:53:20.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.611Z",
+      "ingestedAt": "2026-12-26T11:25:22.838Z",
       "id": "a_5528f83b4912",
       "steelStream": true,
       "tags": [
@@ -93,7 +93,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-09T08:53:26.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.612Z",
+      "ingestedAt": "2026-12-26T11:25:22.839Z",
       "id": "a_40b301298894",
       "steelStream": true,
       "tags": [
@@ -121,7 +121,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-03T07:53:48.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.612Z",
+      "ingestedAt": "2026-12-26T11:25:22.839Z",
       "id": "a_61e31756f73c",
       "steelStream": true,
       "tags": [
@@ -148,7 +148,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-23T18:56:00.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.853Z",
+      "ingestedAt": "2026-12-26T11:25:23.299Z",
       "id": "a_bd84212e532e",
       "steelStream": false,
       "tags": [
@@ -176,7 +176,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-23T15:29:00.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.853Z",
+      "ingestedAt": "2026-12-26T11:25:23.300Z",
       "id": "a_6f6650182c11",
       "steelStream": false,
       "tags": [
@@ -203,7 +203,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-22T15:49:37.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.854Z",
+      "ingestedAt": "2026-12-26T11:25:23.300Z",
       "id": "a_57e5747acc38",
       "steelStream": false,
       "tags": [
@@ -230,7 +230,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-22T15:12:00.000Z",
-      "ingestedAt": "2026-12-25T11:55:12.855Z",
+      "ingestedAt": "2026-12-26T11:25:23.301Z",
       "id": "a_3ff3e90dd727",
       "steelStream": false,
       "tags": [
