@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "generatedAt": "2026-12-30T12:31:39.433Z",
+  "generatedAt": "2026-12-31T12:51:40.733Z",
   "status": "degraded",
   "articleCount": 8,
   "publishedToday": 0,
@@ -15,7 +15,7 @@
     {
       "name": "worldsteel",
       "status": "live",
-      "lastSuccess": "2026-12-30T12:31:37.921Z",
+      "lastSuccess": "2026-12-31T12:51:39.208Z",
       "reason": null,
       "itemsKept": 5
     },
@@ -36,7 +36,7 @@
     {
       "name": "Supply Chain Dive",
       "status": "live",
-      "lastSuccess": "2026-12-30T12:31:37.921Z",
+      "lastSuccess": "2026-12-31T12:51:39.208Z",
       "reason": null,
       "itemsKept": 3
     },
