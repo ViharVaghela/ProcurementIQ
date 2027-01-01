@@ -1,35 +1,7 @@
 {
   "schemaVersion": "2.1",
-  "__lastGoodGeneratedAt": "2026-12-31T12:51:40.733Z",
+  "__lastGoodGeneratedAt": "2027-01-01T13:23:32.209Z",
   "articles": [
-    {
-      "headline": "Blog: Reflections on International Process Safety Day 2026",
-      "summary": "The steel industry reflects on progress and reinforces its commitment to safety and health using proactive approaches. Read more. The post Blog: Reflections on International Process Safety Day 2026 appeared first on worldsteel.org .",
-      "url": "https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/",
-      "source": "worldsteel",
-      "sourceConf": 91,
-      "feedTier": 1,
-      "publishedAt": "2026-12-02T04:59:56.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.063Z",
-      "id": "a_5dde0abc418d",
-      "steelStream": true,
-      "tags": [
-        "Steel",
-        "Iron Ore"
-      ],
-      "category": "Commodity Intelligence",
-      "urgency": "INFO",
-      "costImpact": 2,
-      "supplyRisk": 1,
-      "urgencyScore": 2,
-      "strategic": 1,
-      "riskScore": 1,
-      "oppScore": 1,
-      "amnsScore": 73,
-      "amnsBand": "Medium",
-      "breaking": false,
-      "trending": false
-    },
     {
       "headline": "November 2026 crude steel production",
       "summary": "World crude steel production for the 70 countries reporting to worldsteel was 137.6 million tonnes (Mt) in November 2026, a 2.4% decrease compared to November 2025. The post November 2026 crude steel production appeared first on worldsteel.org .",
@@ -38,7 +10,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-22T08:27:35.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.060Z",
+      "ingestedAt": "2027-01-01T13:23:31.689Z",
       "id": "a_8ca40ee9ebc4",
       "steelStream": true,
       "tags": [
@@ -66,7 +38,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-21T07:53:20.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.062Z",
+      "ingestedAt": "2027-01-01T13:23:31.690Z",
       "id": "a_5528f83b4912",
       "steelStream": true,
       "tags": [
@@ -93,7 +65,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-09T08:53:26.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.063Z",
+      "ingestedAt": "2027-01-01T13:23:31.691Z",
       "id": "a_40b301298894",
       "steelStream": true,
       "tags": [
@@ -121,7 +93,7 @@
       "sourceConf": 91,
       "feedTier": 1,
       "publishedAt": "2026-12-03T07:53:48.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.063Z",
+      "ingestedAt": "2027-01-01T13:23:31.691Z",
       "id": "a_61e31756f73c",
       "steelStream": true,
       "tags": [
@@ -141,6 +113,33 @@
       "trending": false
     },
     {
+      "headline": "US to install 15% tariff on refined copper starting Jan. 1",
+      "summary": "The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, per a proclamation signed Wednesday.&nbsp;",
+      "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+      "source": "Supply Chain Dive",
+      "sourceConf": 85,
+      "feedTier": 2,
+      "publishedAt": "2027-01-01T00:43:00.000Z",
+      "ingestedAt": "2027-01-01T13:23:31.960Z",
+      "id": "a_96af9fb59626",
+      "steelStream": false,
+      "tags": [
+        "Trade Tariffs"
+      ],
+      "category": "Risk Intelligence",
+      "urgency": "INFO",
+      "costImpact": 2,
+      "supplyRisk": 1,
+      "urgencyScore": 3,
+      "strategic": 1,
+      "riskScore": 1,
+      "oppScore": 2,
+      "amnsScore": 50,
+      "amnsBand": "Low",
+      "breaking": false,
+      "trending": false
+    },
+    {
       "headline": "Tariffs, war and automation: A visual look at 2026 supply chains",
       "summary": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.",
       "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
@@ -148,7 +147,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-23T18:56:00.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.326Z",
+      "ingestedAt": "2027-01-01T13:23:31.960Z",
       "id": "a_bd84212e532e",
       "steelStream": false,
       "tags": [
@@ -176,7 +175,7 @@
       "sourceConf": 85,
       "feedTier": 2,
       "publishedAt": "2026-12-23T15:29:00.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.326Z",
+      "ingestedAt": "2027-01-01T13:23:31.961Z",
       "id": "a_6f6650182c11",
       "steelStream": false,
       "tags": [
@@ -190,33 +189,6 @@
       "strategic": 1,
       "riskScore": 1,
       "oppScore": 1,
-      "amnsScore": 50,
-      "amnsBand": "Low",
-      "breaking": false,
-      "trending": false
-    },
-    {
-      "headline": "CMA CGM wants to up Los Angeles port capacity by 30%",
-      "summary": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
-      "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
-      "source": "Supply Chain Dive",
-      "sourceConf": 85,
-      "feedTier": 2,
-      "publishedAt": "2026-12-22T15:49:37.000Z",
-      "ingestedAt": "2026-12-31T12:51:40.327Z",
-      "id": "a_57e5747acc38",
-      "steelStream": false,
-      "tags": [
-        "Freight"
-      ],
-      "category": "Supplier Intelligence",
-      "urgency": "INFO",
-      "costImpact": 2,
-      "supplyRisk": 1,
-      "urgencyScore": 2,
-      "strategic": 1,
-      "riskScore": 1,
-      "oppScore": 2,
       "amnsScore": 50,
       "amnsBand": "Low",
       "breaking": false,
