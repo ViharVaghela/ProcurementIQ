@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.1",
-  "generatedAt": "2027-01-01T13:23:32.209Z",
+  "generatedAt": "2027-01-02T11:56:32.554Z",
   "status": "degraded",
-  "articleCount": 7,
-  "publishedToday": 1,
+  "articleCount": 6,
+  "publishedToday": 0,
   "feedsAttempted": 5,
   "feedsSucceeded": 2,
   "feedsFailed": [
@@ -15,9 +15,9 @@
     {
       "name": "worldsteel",
       "status": "live",
-      "lastSuccess": "2027-01-01T13:23:30.780Z",
+      "lastSuccess": "2027-01-02T11:56:31.094Z",
       "reason": null,
-      "itemsKept": 4
+      "itemsKept": 3
     },
     {
       "name": "Mining.com",
@@ -36,7 +36,7 @@
     {
       "name": "Supply Chain Dive",
       "status": "live",
-      "lastSuccess": "2027-01-01T13:23:30.780Z",
+      "lastSuccess": "2027-01-02T11:56:31.094Z",
       "reason": null,
       "itemsKept": 3
     },
@@ -49,10 +49,10 @@
     }
   ],
   "sourceDistribution": {
-    "worldsteel": 4,
+    "worldsteel": 3,
     "Supply Chain Dive": 3
   },
-  "oldestArticle": "2026-12-03T07:53:48.000Z",
+  "oldestArticle": "2026-12-09T08:53:26.000Z",
   "newestArticle": "2027-01-01T00:43:00.000Z",
   "rejected": {
     "total": 7,
